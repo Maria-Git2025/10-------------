@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Андрианова Мария Ивановна - Группа 241-361 - Лабораторная работа №10
+    </title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-content">
+        <img
+          src="Логотип.webp"
+          alt="Логотип Московского Политеха"
+          class="university-logo"
+        />
+        <div class="header-info">
+          <h1>Лабораторная работа №10. Анализ текста</h1>
+          <div class="student-details">
+            <p><strong>ФИО:</strong> Андрианова Мария Ивановна</p>
+            <p><strong>Группа:</strong> 241-361</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="content-wrapper">
+        <div class="params-form">
+          <h3>Ввод текста для анализа</h3>
+          <form method="POST" action="result.php">
+            <div class="form-row">
+              <span class="form-label">Текст для анализа:</span>
+              <div class="form-field">
+                <textarea
+                  name="data"
+                  rows="10"
+                  required
+                  placeholder="Введите текст на русском или английском языке..."
+                  class="text-input"
+                ></textarea>
+              </div>
+            </div>
+            <button type="submit" class="submit-btn">Анализировать</button>
+          </form>
+        </div>
+
+        <div class="function-info">
+          <p><strong>Описание анализатора текста:</strong></p>
+          <p>
+            Программа анализирует введенный текст и выводит следующую
+            информацию:
+          </p>
+          <ul class="results-list">
+            <li>Количество символов в тексте (включая пробелы)</li>
+            <li>Количество букв</li>
+            <li>Количество строчных и заглавных букв по отдельности</li>
+            <li>Количество знаков препинания</li>
+            <li>Количество цифр</li>
+            <li>Количество слов</li>
+            <li>
+              Количество вхождений каждого символа текста (без различия верхнего
+              и нижнего регистров)
+            </li>
+            <li>
+              Список всех слов в тексте и количество их вхождений,
+              отсортированный по алфавиту
+            </li>
+          </ul>
+          <p><strong>Поддерживаемые языки:</strong> русский и английский</p>
+          <p><strong>Кодировка:</strong> UTF-8</p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <p>Московский политехнический университет</p>
+        <p>© 2025 Лабораторная работа №10</p>
+      </div>
+    </footer>
+  </body>
+</html>
